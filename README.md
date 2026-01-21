@@ -1,4 +1,4 @@
-## Hi 👋, I am Rafael Prévost, a Software Developer at [Evernow](https://www.evernow.com) 
+## Hi 👋, I am Rafael Prévost, a Software Developer
 
 - Passionate about backend programming 
 - A functionnal programmer enthousiaste but not neglecting OOP
