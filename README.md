@@ -1,6 +1,6 @@
 ## Hi 👋, I am Rafael Prévost, a Software Developer
 
-- A backend software devloper 
+- A backend software developer 
 - A functionnal programmer enthousiaste
 - Exploring depending types and OS dev. [To see the progress : https://github.com/pitype-lab/pi-os and https://github.com/pitype-lab/pi-osblog]
 
