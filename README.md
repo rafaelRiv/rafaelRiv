@@ -2,7 +2,7 @@
 
 - A backend software devloper 
 - A functionnal programmer enthousiaste
-- Exploring depending types and OS dev. [See the progress](https://github.com/pitype-lab/pi-os and https://github.com/pitype-lab/pi-osblog).
+- Exploring depending types and OS dev. [To see the progress : https://github.com/pitype-lab/pi-os and https://github.com/pitype-lab/pi-osblog]
 
 ### Knowledge
 
