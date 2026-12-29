@@ -1,8 +1,8 @@
 ## Hi 👋, I am Rafael Prévost, a Software Developer
 
-- Passionate about backend programming 
-- A functionnal programmer enthousiaste but not neglecting OOP
-- Starting to explore depending types and OS dev. [See the progress](https://rafaelriv.github.io/piblog/). Be patient, it is the beginning of the journey.
+- A backend software devloper 
+- A functionnal programmer enthousiaste
+- Exploring depending types and OS dev. [See the progress](https://github.com/pitype-lab/pi-os and https://github.com/pitype-lab/pi-osblog).
 
 ### Knowledge
 
